@@ -27,7 +27,7 @@ ADMIN_PASSWORD = "wuyoushu0110"
 # KV 绑定：存储配置、API Key、用量统计等
 [[kv_namespaces]]
 binding = "KV"
-id = "692bd958d51b4890a02b5fe637cddae2"
+id = "82f7ae157bef405495e7d240d36a3fd4"
 
 # Durable Object：API 密钥的强一致已用次数计数（原子检查+递增，杜绝限次数超卖）
 # 每把 key 对应一个命名的 DO 实例；看板展示与限次校验均从此读/写 used。
