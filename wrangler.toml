@@ -10,12 +10,12 @@
 name = "cf-ai-gw"
 main = "src/index.js"
 compatibility_date = "2025-08-01"
-account_id = "cc4b64888d2bb80770ff42b0e3c1fad2"
+account_id = “9b79ed8211467b18ac0c1fe838f1f2db”
 
 
 # 管理密码（用户要求明文 var，不用 secret）
 [vars]
-ADMIN_PASSWORD = "mzyxc8520#"
+ADMIN_PASSWORD = "wuyoushu0110"
 # 可选：开启真实 Neurons 用量看板（仅部署模式 A 且未在面板配置 cfg_accounts 时生效）
 # 需注入一个"仅含 Account > Workers Analytics > Read 权限"的 API Token（最小权限，泄露只能读 Analytics）
 # 配置方式：
