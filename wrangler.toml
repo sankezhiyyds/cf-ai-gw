@@ -41,12 +41,8 @@ name = "USAGE_COUNTER"
 class_name = "UsageCounter"
 
 [[migrations]]
-tag = "v1-key-counter"
-new_classes = ["ApiKeyCounter"]
-
-[[migrations]]
-tag = "v1-usage-counter"
-new_classes = ["UsageCounter"]
+tag = "v1"
+new_sqlite_classes = ["ApiKeyCounter", "UsageCounter"]
 
 # Workers AI 绑定（模式 A：单账号，内部 RPC 调用）
 [ai]
