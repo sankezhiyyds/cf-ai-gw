@@ -10,7 +10,7 @@
 name = "cf-ai-gw"
 main = "src/index.js"
 compatibility_date = "2025-08-01"
-account_id = “9b79ed8211467b18ac0c1fe838f1f2db”
+account_id = "9b79ed8211467b18ac0c1fe838f1f2db"
 
 
 # 管理密码（用户要求明文 var，不用 secret）
